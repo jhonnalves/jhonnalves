@@ -16,7 +16,7 @@ Comecei do zero e aprendo construindo. Hoje desenvolvo sistemas web para empresa
 
 ## Projetos de portfólio (código aberto)
 
-- **[clara-agente-whatsapp](https://github.com/jhonnalves/clara-agente-whatsapp)** — agente de IA no WhatsApp para uma imobiliária de demonstração: busca imóveis, qualifica o cliente e passa a conversa para um corretor. n8n, PostgreSQL, Docker, LLM com tool calling e 306 testes automatizados. *(em desenvolvimento)*
+- **[clara-agente-whatsapp](https://github.com/jhonnalves/clara-agente-whatsapp)** — agente de IA no WhatsApp para uma imobiliária de demonstração: busca imóveis, qualifica o cliente e passa a conversa para um corretor. n8n, PostgreSQL, Docker, LLM com tool calling e mais de 300 testes automatizados. *(em desenvolvimento)*
 - **[tavares-advocacia](https://github.com/jhonnalves/tavares-advocacia)** — site institucional demonstrativo de advocacia (escritório fictício), feito com Next.js e Tailwind, com conformidade OAB.
 - **[python-curso-em-video](https://github.com/jhonnalves/python-curso-em-video)** — exercícios e evolução em Python.
 
