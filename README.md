@@ -1,6 +1,6 @@
 # Jonatan Pinheiro
 
-**Desenvolvedor Web & Automações com IA** · Augusto Corrêa, PA · Estudante de Engenharia de Software (UniCesumar)
+**Desenvolvedor Web com IA** · Augusto Corrêa, PA · Estudante de Engenharia de Software (UniCesumar)
 
 Comecei do zero e aprendo construindo. Hoje desenvolvo sistemas web para empresas e estou direcionando minha carreira para automação e inteligência artificial (agentes de IA, n8n, integrações).
 
@@ -9,21 +9,16 @@ Comecei do zero e aprendo construindo. Hoje desenvolvo sistemas web para empresa
 | Projeto | O que resolve | Stack | Link |
 | --- | --- | --- | --- |
 | **Raiz Burguer** | Cardápio digital com carrinho, pedido para o WhatsApp com GPS e painel administrativo com login e RLS | Next.js, Supabase, Cloudflare Workers | [raizburguer.com.br](https://raizburguer.com.br) |
-| **Rolê Style** | Catálogo digital mobile-first com variações por produto, pedido no WhatsApp com foto da peça e painel administrativo | Supabase, Cloudflare Workers | [rolestyle.com.br](https://rolestyle.com.br) |
+| **Rolê Style** | Catálogo digital mobile-first com variações por produto, pedido no WhatsApp com foto da peça e painel administrativo | Cloudflare Workers e D1 (migrado do Supabase) | [rolestyle.com.br](https://rolestyle.com.br) |
 | **Felipe Cunha Advocacia** | Site institucional com domínio .adv.br, SEO técnico e conformidade com o Provimento 205/2021 da OAB | Next.js, Cloudflare | [felipecunhaprevidenciario.adv.br](https://felipecunhaprevidenciario.adv.br) |
 
 *Código privado por se tratar de projetos de clientes.*
 
 ## Projetos de portfólio (código aberto)
 
+- **[clara-agente-whatsapp](https://github.com/jhonnalves/clara-agente-whatsapp)** — agente de IA no WhatsApp para uma imobiliária de demonstração: busca imóveis, qualifica o cliente e passa a conversa para um corretor. n8n, PostgreSQL, Docker, LLM com tool calling e 306 testes automatizados. *(em desenvolvimento)*
 - **[tavares-advocacia](https://github.com/jhonnalves/tavares-advocacia)** — site institucional demonstrativo de advocacia (escritório fictício), feito com Next.js e Tailwind, com conformidade OAB.
 - **[python-curso-em-video](https://github.com/jhonnalves/python-curso-em-video)** — exercícios e evolução em Python.
-
-## Em desenvolvimento
-
-**Laboratório de automação com IA** — ambiente em Docker Compose com n8n, Evolution API, PostgreSQL e Redis.
-
-Fluxo: WhatsApp → webhook → n8n → agente de IA.
 
 ## Stack
 
